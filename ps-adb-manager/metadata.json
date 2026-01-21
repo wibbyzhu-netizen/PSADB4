@@ -1,0 +1,7 @@
+{
+  "name": "PS-ADB Manager",
+  "description": "A sophisticated PlayStation rental billing system featuring automated Android TV control via ADB-over-IP, real-time revenue tracking, and AI-powered business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
